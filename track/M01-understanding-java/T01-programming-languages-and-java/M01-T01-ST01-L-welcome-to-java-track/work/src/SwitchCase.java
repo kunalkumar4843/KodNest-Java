@@ -16,7 +16,7 @@ public class SwitchCase {
                 break;
 
             default:
-                System.out.println("Invalid");
+                System.out.println("Invalid Answer");
         }
     }
 }

@@ -10,7 +10,7 @@ public class IfElse {
         } else if (marks >= 35 && marks <= 60) {
             System.out.println("Grade D");
         } else {
-            System.out.println("You are Great");
+            System.out.println("You are Great Guy");
         }
     }
 }
