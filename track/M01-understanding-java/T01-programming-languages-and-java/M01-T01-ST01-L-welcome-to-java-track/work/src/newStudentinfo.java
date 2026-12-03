@@ -20,5 +20,6 @@ public class newStudentinfo {
         System.out.println("Percentage: " + percentage);
         System.out.println("Placement status: " + placementStatus);
         System.out.println("Grade: " + grade);
+
     }
 }
